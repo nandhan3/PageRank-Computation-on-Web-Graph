@@ -1,0 +1,6 @@
+{
+  "name": "PageRank MapReduce Workbench",
+  "description": "Big Data PageRank computation on web graphs using Hadoop MapReduce, HDFS storage inspection, iterative Map/Shuffle/Reduce tracing, and Java/Python implementation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

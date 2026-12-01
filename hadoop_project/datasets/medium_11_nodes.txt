@@ -1,0 +1,11 @@
+Home	About,Products,Blog,Docs
+About	Home,Team
+Products	Home,Pricing,Docs
+Blog	Home,Docs,Article1,Article2
+Docs	Home,API,Guide
+Team	About,Home
+Pricing	Products,Home
+API	Docs,Guide
+Guide	Docs,API
+Article1	Blog,Docs
+Article2	Blog,Products
